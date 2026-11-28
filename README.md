@@ -115,10 +115,6 @@ My primary focus is the **JavaScript / TypeScript ecosystem** — **Next.js, Rea
 <br /><br />
 
 <img width="72%" src="https://streak-stats.demolab.com?user=Alaa-Fawaz-Manea-AFM&theme=tokyonight&hide_border=true" alt="Streak" />
-
-<br /><br />
-
-<img width="88%" src="https://github-readme-activity-graph.up.railway.app/graph?username=Alaa-Fawaz-Manea-AFM&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
 </div>
 
 ---
