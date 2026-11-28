@@ -70,7 +70,7 @@ My primary focus is the **JavaScript / TypeScript ecosystem**, including Next.js
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,dart,html,css" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css" alt="Programming Languages" />
 </p>
 
 | Language | Focus |
@@ -79,7 +79,6 @@ My primary focus is the **JavaScript / TypeScript ecosystem**, including Next.js
 | TypeScript | Type-safe frontend and backend development |
 | HTML5 | Semantic web structure |
 | CSS3 | Responsive styling and layouts |
-| Dart | Mobile application development |
 
 ### 🎨 Frontend Development
 
