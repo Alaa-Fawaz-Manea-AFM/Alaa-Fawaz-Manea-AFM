@@ -81,9 +81,9 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
 | **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,dart,html,css" alt="Languages" /> |
 | **Frontend & UI** | <img src="https://skillicons.dev/icons?i=nextjs,react,redux,tailwind,sass,bootstrap" alt="Frontend" /> |
 | **Backend & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql" alt="Backend" /> |
-| **Mobile Dev** | <img src="https://skillicons.dev/icons?i=react,dart" alt="Mobile" /> |
+| **Mobile Dev** | <img src="https://skillicons.dev/icons?i=react" alt="Mobile" /> |
 | **Databases, ORMs & ODM** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,sequelize" alt="Databases" /> |
-| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman,linux" alt="DevOps" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman" alt="DevOps" /> |
 
 </div>
 
