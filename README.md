@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
   <a href="https://github.com/Alaa-Fawaz-Manea-AFM">
     <img src="https://github.com/Alaa-Fawaz-Manea-AFM.png" width="150" height="150" alt="Alaa Fawaz" />
@@ -11,7 +11,10 @@
   **Building modern, scalable, and high-performance digital experiences.**
 
   <p>
-    <a href="https://linkedin.com/in/alaa-fawaz-manea">
+    <a href="https://alaa-fawaz-manea-afm.vercel.app/">
+      <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://linkedin.com/in/alaa-fawaz-manea/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:alaa.fawaz.manea@gmail.com">
@@ -21,6 +24,22 @@
       <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
   </p>
+
+</div>
+
+---
+
+## 🌐 Personal Portfolio
+
+Explore my personal portfolio to learn more about me, discover my technical skills, and explore the web applications and projects I have developed.
+
+<div align="center">
+
+  <a href="https://alaa-fawaz-manea-afm.vercel.app/">
+    <img src="https://img.shields.io/badge/Explore_My_Portfolio-Visit_Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" />
+  </a>
+
+  **Website:** https://alaa-fawaz-manea-afm.vercel.app/
 
 </div>
 
@@ -102,7 +121,7 @@ My primary focus is the **JavaScript / TypeScript ecosystem**, including Next.js
 ### 📱 Mobile Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,expo,dart" alt="Mobile Development Technologies" />
+  <img src="https://skillicons.dev/icons?i=react,dart" alt="Mobile Development Technologies" />
 </p>
 
 - React Native
@@ -167,7 +186,7 @@ A comprehensive educational platform designed to connect students, teachers, and
 
 `Next.js` `React.js` `NestJS` `TypeScript` `Prisma` `PostgreSQL` `WebSockets` `Tailwind CSS`
 
-**Links:** [Frontend](https://center-masr-full-stack-graduation-n.vercel.app/) · [Backend](https://center-masr-full-stack-graduation.vercel.app/) · [GitHub Repository](https://github.com/Alaa-Fawaz-Manea-AFM/center_masr_Full_Stack_Graduation)
+**Links:** [Live Frontend](https://center-masr-full-stack-graduation-n.vercel.app/) · [Backend](https://center-masr-full-stack-graduation.vercel.app/) · [GitHub Repository](https://github.com/Alaa-Fawaz-Manea-AFM/center_masr_Full_Stack_Graduation)
 
 ### 🛒 2. NEXUS | Full-Stack E-Commerce Platform
 
@@ -186,7 +205,7 @@ A modern E-Commerce platform featuring a responsive storefront, product manageme
 
 `Next.js` `React.js` `NestJS` `TypeScript` `Prisma` `PostgreSQL` `Redis` `Redux Toolkit` `Tailwind CSS`
 
-**Links:** [Frontend](https://e-commerce-full-stack-uebm.vercel.app/) · [Backend](https://e-commerce-full-stack-steel.vercel.app/) · [GitHub Repository](https://github.com/Alaa-Fawaz-Manea-AFM/e-commerce-Full-Stack)
+**Links:** [Live Frontend](https://e-commerce-full-stack-uebm.vercel.app/) · [Backend](https://e-commerce-full-stack-steel.vercel.app/) · [GitHub Repository](https://github.com/Alaa-Fawaz-Manea-AFM/e-commerce-Full-Stack)
 
 ### 🎬 3. STREAMFLIX | Video Streaming Platform UI
 
@@ -257,7 +276,10 @@ I'm always interested in connecting with developers, discussing software enginee
 
 <br />
 
-<a href="https://linkedin.com/in/alaa-fawaz-manea">
+<a href="https://alaa-fawaz-manea-afm.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://linkedin.com/in/alaa-fawaz-manea/">
   <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:alaa.fawaz.manea@gmail.com">
