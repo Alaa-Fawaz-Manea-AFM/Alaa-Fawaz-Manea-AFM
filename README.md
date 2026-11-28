@@ -80,9 +80,9 @@ I am a **Full-Stack Software Engineer** specializing in building end-to-end, pro
 | **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,dart,html,css" alt="Languages" /> |
 | **Frontend & UI** | <img src="https://skillicons.dev/icons?i=nextjs,react,redux,tailwind,sass,bootstrap" alt="Frontend" /> |
 | **Backend & APIs** | <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express" alt="Backend" /> |
-| **Mobile Dev** | <img src="https://skillicons.dev/icons?i=react,dart" alt="Mobile" /> |
+| **Mobile Dev** | <img src="https://skillicons.dev/icons?i=react," alt="Mobile" /> |
 | **Data & Caching** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma" alt="Databases" /> |
-| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman,linux" alt="DevOps" /> |
+| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman" alt="DevOps" /> |
 
 </div>
 
