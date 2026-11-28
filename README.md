@@ -1,83 +1,269 @@
-<p align="center">
+:::writing{variant="document" id="93714"}
+ <div align="center">
+
   <a href="https://github.com/Alaa-Fawaz-Manea-AFM">
-    <img src="https://images.weserv.nl/?url=github.com/Alaa-Fawaz-Manea-AFM.png?v=4&w=150&h=150&fit=cover&mask=circle" alt="Alaa Fawaz" />
+    <img src="https://github.com/Alaa-Fawaz-Manea-AFM.png" width="150" height="150" style="border-radius: 50%;" alt="Alaa Fawaz" />
   </a>
-</p>
 
-<h1 align="center">Hi, I'm Alaa Fawaz 👋</h1>
-<h3 align="center">🚀 Senior Full-Stack Web Developer</h3>
+  # Hi, I'm Alaa Fawaz 👋
 
-<p align="center">
-  <a href="https://linkedin.com/in/alaa-fawaz-manea"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:alaa.fawaz.manea@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
+  ### Full-Stack Developer | Web & Mobile Applications
 
-<p align="center">
-  A passionate and performance-driven <b>Full-Stack Developer</b> specializing in building modern, scalable, and high-performance real-time web applications. Expert in architecting robust enterprise ecosystems using the <b>PERN/NERN Stack</b> (Next.js, NestJS, Prisma, PostgreSQL) combined with event-driven communication via WebSockets.
-</p>
+  **Building modern, scalable, and high-performance digital experiences.**
 
-<p align="center">
-  <i>"With a strong analytical eye for database optimization and pixel-perfect dynamic user interfaces, I focus on turning complex technical logic into fluid, premium digital products."</i>
-</p>
+  <p>
+    <a href="https://linkedin.com/in/alaa-fawaz-manea">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:alaa.fawaz.manea@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+    <a href="https://github.com/Alaa-Fawaz-Manea-AFM">
+      <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
 
----
-
-### ⚡ Technical Arsenal
-
-| Layer | Technologies & Tools |
-| :--- | :--- |
-| **Frontend** | `Next.js` `React.js` `TypeScript` `TailwindCSS v4` `Redux Toolkit` `Framer Motion` |
-| **Backend & Real-time** | `Express` `NestJS` `Node.js` `WebSockets (WS/Socket.io)` `RESTful APIs` |
-| **Database & Caching** | `PostgreSQL` `Prisma ORM` `Sequelize` `Redis` `MongoDB` `Mongoose`  `SQL Indexing` |
-| **DevOps & Hosting** | `Docker` `Git/GitHub` `Railway` `Vercel` |
+</div>
 
 ---
 
-### 📂 Featured Full-Stack Projects
+## 👨‍💻 About Me
 
-#### 🏫 1. Center Masr | Educational & Social Management Platform
-*A comprehensive management and real-time social networking ecosystem engineered for educational centers, handling dynamic interaction workflows across 3+ core roles (centers, teachers, and students).*
-*   **Backend & Security:** Architected using **NestJS** and **TypeScript** with structured modules, Role-Based Access Control (RBAC), and secure JWT session management.
-*   **Real-time Chat Engine:** Engineered a low-latency chat application from scratch integrating raw **WebSockets (WS/Socket.io)** for seamless bi-directional instant messaging, featuring a fluid WhatsApp-like adaptive layout.
-*   **Database Optimization:** Designed a complex relational database schema utilizing **Prisma ORM** and **PostgreSQL**, improving querying throughput and **reducing query latency by 15%** via optimized indexing.
-*   **Deployment:** Migrated the production environment to **Railway** successfully overcoming cross-origin resource sharing (CORS) and hosting compatibility boundaries.
-*   *🛠️ Tech Stack:* `Next.js` • `NestJS` • `Prisma` • `PostgreSQL` • `WebSockets` • `TailwindCSS` • `Railway`
+I'm a **Full-Stack Developer** passionate about designing and developing modern web and mobile applications, building scalable backend architectures, and creating responsive, user-friendly interfaces.
 
-#### 🛒 2. Nexus | Advanced E-Commerce Platform
-*A high-performance, enterprise-grade E-Commerce ecosystem featuring a responsive customer storefront, multi-vendor dashboard, and secure checkout pipelines.*
-*   **Payments & Inventory:** Integrated secure payment gateways (Stripe/Paymob) and built a real-time stock synchronization engine to prevent overselling.
-*   **Performance & Caching:** Implemented **Redis Caching** for product catalogs and search queries, **reducing database read loads by 35%** and achieving sub-50ms server responses.
-*   *🛠️ Tech Stack:* `Next.js` • `NestJS` • `Prisma` • `PostgreSQL` • `Redis` • `Redux Toolkit` • `TailwindCSS`
+I work across the full development lifecycle, from designing relational databases and building secure RESTful APIs to developing dynamic frontend applications and integrating real-time communication.
 
-#### 🎬 3. Streamflix | Scale-Optimized Video Streaming App
-*A premium video streaming architecture built to replicate core cinematic streaming experiences, focusing heavily on video delivery and asset optimization.*
-*   **Media Streaming:** Engineered custom NestJS stream controllers to pipe video data chunk-by-chunk, minimizing memory overhead and saving server bandwidth.
-*   **Frontend Optimization:** Accelerated layout paint times by applying strict Next.js Image optimization and lazy loading, hitting a **95+ Lighthouse Performance Score**.
-*   *🛠️ Tech Stack:* `Next.js` • `Framer Motion` • `NestJS` • `Prisma` • `PostgreSQL` • `AWS S3 / Cloudinary`
+My primary focus is the **JavaScript / TypeScript ecosystem**, including Next.js, React.js, Node.js, and NestJS, while expanding into mobile application development using **React Native and Expo**.
 
-#### 💬 4. Vibe | Dynamic Real-Time Social Network
-*A modern social networking platform designed for high user engagement, complex connections, and live interactivity.*
-*   **Socio-Graph Modeling:** Modeled an advanced self-referential structure in PostgreSQL to efficiently index user connections (Followers/Following) and optimize custom user feeds.
-*   **Live Notification Engine:** Structured event-driven WebSocket gateways in NestJS to trigger instant in-app push alerts for likes, comments, and real-time interactions.
-*   *🛠️ Tech Stack:* `Next.js` • `NestJS` • `WebSockets` • `Prisma` • `PostgreSQL` • `Zustand` • `Framer Motion`
+- 💻 Building modern frontend and backend applications.
+- ⚙️ Developing scalable RESTful APIs and backend architectures.
+- 🔐 Implementing JWT authentication and Role-Based Access Control (RBAC).
+- 🗄️ Designing relational databases and optimizing queries.
+- ⚡ Working with WebSockets and real-time communication.
+- 📱 Exploring cross-platform mobile development with React Native and Expo.
+- 🚀 Deploying applications and managing development workflows.
+
+> "I enjoy transforming complex technical requirements into clean architecture, efficient systems, and polished user experiences."
 
 ---
 
-### 📊 GitHub Coding Activity
+## ⚡ Technical Skills & Technologies
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Alaa-Fawaz-Manea-AFM&show_icons=true&theme=tokyonight&count_private=true" alt="Alaa's GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alaa-Fawaz-Manea-AFM&layout=compact&theme=tokyonight&hide_progress=true" alt="Top Languages" />
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,dart,html,css" alt="Programming Languages" />
 </p>
+
+| Language | Focus |
+|---|---|
+| JavaScript (ES6+) | Modern application development |
+| TypeScript | Type-safe frontend and backend development |
+| HTML5 | Semantic web structure |
+| CSS3 | Responsive styling and layouts |
+| Dart | Mobile application development |
+
+### 🎨 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,sass" alt="Frontend Technologies" />
+</p>
+
+- React.js
+- Next.js
+- TypeScript
+- Redux Toolkit
+- Context API
+- Tailwind CSS
+- Tailwind CSS v4
+- Sass / SCSS
+- Bootstrap
+- Framer Motion
+- Shadcn/ui
+- Responsive Web Design
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" alt="Backend Technologies" />
+</p>
+
+- Node.js
+- NestJS
+- Express.js
+- RESTful API Development
+- WebSockets
+- Socket.IO
+- JWT Authentication
+- Role-Based Access Control (RBAC)
+- Class Validator
+- Modular Backend Architecture
+- Server-Side Development
+
+### 📱 Mobile Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,dart" alt="Mobile Development Technologies" />
+</p>
+
+- React Native
+- Expo
+- JavaScript / TypeScript
+- Cross-Platform Mobile Development
+- Mobile UI Development
+
+### 🗄️ Database & Data Management
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma" alt="Database Technologies" />
+</p>
+
+- PostgreSQL
+- MySQL
+- MongoDB
+- Redis
+- Prisma ORM
+- Sequelize ORM
+- Mongoose
+- Database Schema Design
+- SQL Queries & Indexing
+- Relational Database Modeling
+- Query Optimization
+
+### 🚀 DevOps, Cloud & Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman,linux" alt="Development Tools" />
+</p>
+
+- Git & GitHub
+- Docker
+- Vercel
+- Railway
+- Postman
+- Cloudinary
+- AWS S3
+- API Testing
+- Environment Configuration
+- Application Deployment
 
 ---
 
-### 🤝 Connect & Collaborate
+## 🏗️ Featured Projects
 
-<p align="center">
-  I am always open to discussing new projects, clean architecture, or frontend/backend scaling challenges. Let's connect!
-</p>
+### 🏫 1. Center Masr | Educational Management Platform
 
-*   **📱 Phone / WhatsApp:** [+20 106 041 7763](tel:+201060417763) | [+20 114 978 9559](tel:+201149789559)
-*   **📍 Location:** Egypt 🇪🇬
+A comprehensive educational platform designed to connect students, teachers, and educational centers through a unified digital ecosystem.
+
+**Key Highlights:**
+- Developed a modular backend architecture using NestJS and TypeScript.
+- Implemented JWT authentication and Role-Based Access Control (RBAC).
+- Built educational management functionality for multiple user roles.
+- Developed a real-time chat system using WebSockets.
+- Implemented online presence and real-time user status tracking.
+- Designed relational database schemas using Prisma ORM and PostgreSQL.
+
+**Tech Stack:**
+
+`Next.js` `React.js` `NestJS` `TypeScript` `Prisma` `PostgreSQL` `WebSockets` `Tailwind CSS`
+
+**Links:** [Frontend](https://center-masr-full-stack-graduation-n.vercel.app/) · [Backend](https://center-masr-full-stack-graduation.vercel.app/) · [GitHub Repository](https://github.com/Alaa-Fawaz-Manea-AFM/center_masr_Full_Stack_Graduation)
+
+### 🛒 2. NEXUS | Full-Stack E-Commerce Platform
+
+A modern E-Commerce platform featuring a responsive storefront, product management, secure authentication, order processing, and Admin and Vendor dashboards.
+
+**Key Highlights:**
+- Built a responsive storefront using Next.js and TypeScript.
+- Developed backend services and RESTful APIs using NestJS.
+- Implemented JWT authentication and role-based authorization.
+- Designed relational database models using Prisma and PostgreSQL.
+- Integrated product, cart, inventory, and order management functionality.
+- Used Redis caching as part of the backend architecture.
+
+**Tech Stack:**
+
+`Next.js` `React.js` `NestJS` `TypeScript` `Prisma` `PostgreSQL` `Redis` `Redux Toolkit` `Tailwind CSS`
+
+**Links:** [Frontend](https://e-commerce-full-stack-uebm.vercel.app/) · [Backend](https://e-commerce-full-stack-steel.vercel.app/) · [GitHub Repository](https://github.com/Alaa-Fawaz-Manea-AFM/e-commerce-Full-Stack)
+
+### 🎬 3. STREAMFLIX | Video Streaming Platform UI
+
+A cinematic streaming-platform interface inspired by modern movie streaming services, focusing on user experience, responsive layouts, and visual performance.
+
+**Key Highlights:**
+- Designed a modern movie browsing experience.
+- Built interactive interfaces using Next.js and Framer Motion.
+- Implemented responsive content layouts and skeleton loading screens.
+- Focused on image optimization and lazy loading.
+- Designed movie discovery and personal list interfaces.
+
+**Tech Stack:**
+
+`Next.js` `React.js` `Framer Motion` `Tailwind CSS` `TypeScript`
+
+### 💬 4. VIBE | Full-Stack Social Media Platform
+
+A modern social networking application designed to support user interactions, content sharing, and social relationships.
+
+**Key Highlights:**
+- Developed a dynamic social media activity feed.
+- Implemented follow and unfollow functionality.
+- Built post likes and nested comments.
+- Designed relational follower/following relationships using PostgreSQL.
+- Integrated Cloudinary for image uploads.
+- Used Redux Toolkit for frontend state management.
+
+**Tech Stack:**
+
+`Next.js` `React.js` `NestJS` `TypeScript` `Prisma` `PostgreSQL` `Redux Toolkit` `Cloudinary`
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Alaa-Fawaz-Manea-AFM&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alaa-Fawaz-Manea-AFM&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+
+  <br />
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=Alaa-Fawaz-Manea-AFM&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+
+</div>
+
+---
+
+## 🎯 Currently Exploring
+
+- 📱 React Native & Expo for cross-platform mobile applications.
+- 🏗️ Scalable backend architecture with NestJS.
+- ⚡ Performance optimization and database efficiency.
+- 🔐 Secure authentication and application architecture.
+- 🚀 Modern development and deployment workflows.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+  I'm always interested in connecting with developers, discussing software engineering, exploring new technologies, and collaborating on meaningful projects.
+
+  <br />
+
+  <a href="https://linkedin.com/in/alaa-fawaz-manea">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:alaa.fawaz.manea@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+  <br /><br />
+
+  **Thanks for visiting my profile! ⭐**
+
+</div>
+:::
