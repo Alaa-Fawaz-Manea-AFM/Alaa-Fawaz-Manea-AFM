@@ -127,7 +127,7 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛒 NEXUS — E-Commerce Enterprise System</h3>
+      <h3>🛒 E-Commerce Enterprise System</h3>
       <p>Full-stack e-commerce application with shopping flows, dynamic catalogs, custom filtering, and Admin/Vendor dashboards.</p>
       <ul>
         <li>Boosted rendering speed by <b>25%</b> via <b>Next.js</b></li>
