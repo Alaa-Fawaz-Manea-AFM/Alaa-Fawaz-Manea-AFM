@@ -118,8 +118,7 @@ My primary focus is the **JavaScript / TypeScript ecosystem** — **Next.js, Rea
 
 <br /><br />
 
-<img width="88%" src="https://github-readme-activity-graph.vercel.app/graph?username=Alaa-Fawaz-Manea-AFM&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
-
+<img width="88%" src="https://github-readme-activity-graph.up.railway.app/graph?username=Alaa-Fawaz-Manea-AFM&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
 </div>
 
 ---
