@@ -196,8 +196,6 @@ I am a **Full-Stack Software Engineer** specializing in building end-to-end, pro
 
 <br /><br />
 
-<img width="92%" src="https://github-readme-activity-graph.up.railway.app/graph?username=Alaa-Fawaz-Manea-AFM&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
-
 </div>
 
 ---
