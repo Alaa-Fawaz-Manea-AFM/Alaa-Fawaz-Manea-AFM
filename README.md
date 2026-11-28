@@ -150,7 +150,7 @@ My primary focus is the **JavaScript / TypeScript ecosystem**, including Next.js
 ### 🚀 DevOps, Cloud & Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman,linux" alt="Development Tools" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman" alt="Development Tools" />
 </p>
 
 - Git & GitHub
