@@ -1,222 +1,107 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:09090B,40:312E81,100:7C3AED&text=Alaa%20Fawaz%20Manea&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20WEB%20%26%20MOBILE&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:0A66C2&height=220&section=header&text=Alaa%20Fawaz%20Manea&fontSize=48&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Next.js%20%7C%20NestJS%20%7C%20TypeScript&descAlignY=58&descSize=18" width="100%" alt="Header Banner" />
 
 <a href="https://github.com/Alaa-Fawaz-Manea-AFM">
-<img src="https://github.com/Alaa-Fawaz-Manea-AFM.png" width="155" alt="Alaa Fawaz"/>
+  <img src="https://github.com/Alaa-Fawaz-Manea-AFM.png" width="150" height="150" alt="Alaa Fawaz" />
 </a>
 
-# ALAA FAWAZ MANEA
+<h3>Building modern, scalable, and high-performance digital experiences.</h3>
 
-### Full-Stack Developer | Web & Mobile
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=8A2BE2&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;JavaScript+%7C+TypeScript+Ecosystem;Next.js+%2B+NestJS+Architect;Clean+Architecture+%26+Real-Time+Systems" alt="Typing SVG" />
 
-<p>
-Building scalable applications, powerful backend systems
-<br/>
-and exceptional digital experiences.
-</p>
+<br /><br />
 
-<a href="https://alaa-fawaz-manea-afm.vercel.app/">
-<img src="https://img.shields.io/badge/🌐_PORTFOLIO-7C3AED?style=for-the-badge" />
-</a>
-<a href="https://linkedin.com/in/alaa-fawaz-manea/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:alaa.fawaz.manea@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/Alaa-Fawaz-Manea-AFM">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<a href="https://alaa-fawaz-manea-afm.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/alaa-fawaz-manea/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:alaa.fawaz.manea@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://github.com/Alaa-Fawaz-Manea-AFM"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-<br/><br/>
+<br /><br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Next.js+%2B+NestJS+Developer;JavaScript+%26+TypeScript+Ecosystem;Building+Modern+Digital+Experiences;Exploring+React+Native+%26+Expo" alt="Typing SVG"/>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Alaa-Fawaz-Manea-AFM&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/Alaa-Fawaz-Manea-AFM?style=for-the-badge&color=7C3AED&label=FOLLOWERS"/>
+<img src="https://komarev.com/ghpvc/?username=Alaa-Fawaz-Manea-AFM&label=Profile+Views&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/Alaa-Fawaz-Manea-AFM?label=Followers&style=for-the-badge&color=8A2BE2" alt="Followers" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-I'm a **Full-Stack Developer** passionate about building modern web applications, scalable backend architectures, and responsive user experiences.
+I'm a **Full-Stack Developer** passionate about designing and developing modern web and mobile applications. I build scalable backend architectures and create responsive, user-friendly interfaces.
 
-My main focus is the **JavaScript / TypeScript ecosystem**, working across frontend and backend technologies to build complete applications.
+I work across the **full development lifecycle** — from designing relational databases and building secure RESTful APIs, to developing dynamic frontend applications and integrating real-time communication.
 
-I enjoy transforming ideas into functional products through clean architecture, efficient APIs, database design, and modern UI development.
+My primary focus is the **JavaScript / TypeScript ecosystem** — **Next.js, React.js, Node.js, and NestJS** — while expanding into mobile development with **React Native & Expo**.
 
-- 💻 Frontend Development with React.js and Next.js.
-- ⚙️ Backend Development with Node.js and NestJS.
-- 🔐 Authentication, JWT, and Role-Based Access Control.
-- 🗄️ Database Design with PostgreSQL and Prisma.
-- ⚡ Real-Time Communication using WebSockets.
-- 📱 Mobile Development with React Native and Expo.
-- 🚀 Application Deployment and Development Workflows.
+> *"I enjoy transforming complex technical requirements into clean architecture, efficient systems, and polished user experiences."*
 
 ---
 
-## 🧠 My Technology Stack
+## 🛠️ Tech Stack
 
-### 💻 Programming Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,dart,html,css&theme=dark"/>
-</p>
-
-### 🎨 Frontend Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,sass&theme=dark"/>
-</p>
-
-`React.js` `Next.js` `Redux Toolkit` `Context API` `Tailwind CSS` `Sass` `Bootstrap` `Framer Motion` `Shadcn/ui`
-
-### ⚙️ Backend Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express&theme=dark"/>
-</p>
-
-`Node.js` `NestJS` `Express.js` `REST APIs` `WebSockets` `Socket.IO` `JWT` `RBAC` `Class Validator`
-
-### 📱 Mobile Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,dart&theme=dark"/>
-<img src="https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white"/>
-</p>
-
-`React Native` `Expo` `JavaScript` `TypeScript` `Dart`
-
-### 🗄️ Databases & ORMs
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma&theme=dark"/>
-</p>
-
-`PostgreSQL` `MySQL` `MongoDB` `Redis` `Prisma` `Sequelize` `Mongoose`
-
-### 🛠️ Tools & Technologies
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,postman,linux&theme=dark"/>
-</p>
-
-`Git` `GitHub` `Docker` `Vercel` `Railway` `Postman` `Cloudinary` `AWS S3`
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,ts,dart,html,css" alt="Languages" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,sass" alt="Frontend" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" alt="Backend" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=react,dart" alt="Mobile" /> |
+| **Databases & ORMs** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma" alt="Databases" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman,linux" alt="Dev Tools" /> |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01 — 🏫 Center Masr
+### 🎓 Center Masr — Educational Platform
+> A unified platform connecting students, teachers, and educational centers.
 
-**Educational Management Platform**
+- Modular **NestJS** backend with **JWT + RBAC**
+- Real-time chat & presence via **WebSockets**
+- Relational schema with **Prisma + PostgreSQL**
 
-A comprehensive educational platform connecting students, teachers, and educational centers.
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
 
-**Core Features**
-- Multi-role authentication and authorization.
-- JWT Authentication and RBAC.
-- Educational management functionality.
-- Real-time chat using WebSockets.
-- Online presence and user status.
-- Relational database architecture.
-
-**Tech Stack**
-
-`Next.js` `React.js` `NestJS` `TypeScript` `Prisma` `PostgreSQL` `WebSockets`
-
-<p>
-<a href="https://center-masr-full-stack-graduation-n.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://center-masr-full-stack-graduation.vercel.app/">
-<img src="https://img.shields.io/badge/BACKEND-181717?style=for-the-badge&logo=nestjs&logoColor=white"/>
-</a>
-<a href="https://github.com/Alaa-Fawaz-Manea-AFM/center_masr_Full_Stack_Graduation">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+🔗 [Live](https://center-masr-full-stack-graduation-n.vercel.app/) · ⚙️ [Backend](https://center-masr-full-stack-graduation.vercel.app/) · 📂 [GitHub](https://github.com/Alaa-Fawaz-Manea-AFM/center_masr_Full_Stack_Graduation)
 
 ---
 
-### 02 — 🛒 NEXUS
+### 🛒 NEXUS — E-Commerce Platform
+> Modern storefront with Admin & Vendor dashboards, secure auth, and order processing.
 
-**Full-Stack E-Commerce Platform**
+- **Next.js + Redux Toolkit** responsive frontend
+- **NestJS** RESTful APIs with role-based authorization
+- **Redis** caching & **Prisma/PostgreSQL** modeling
 
-A modern E-Commerce application featuring storefront functionality and dedicated Admin and Vendor dashboards.
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
 
-**Core Features**
-- Product and category management.
-- Authentication and role-based authorization.
-- Shopping cart and order management.
-- Inventory management.
-- Responsive storefront.
-- Redis caching.
-
-**Tech Stack**
-
-`Next.js` `NestJS` `TypeScript` `PostgreSQL` `Prisma` `Redis` `Redux Toolkit`
-
-<p>
-<a href="https://e-commerce-full-stack-uebm.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://e-commerce-full-stack-steel.vercel.app/">
-<img src="https://img.shields.io/badge/BACKEND-181717?style=for-the-badge&logo=nestjs&logoColor=white"/>
-</a>
-<a href="https://github.com/Alaa-Fawaz-Manea-AFM/e-commerce-Full-Stack">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+🔗 [Live](https://e-commerce-full-stack-uebm.vercel.app/) · ⚙️ [Backend](https://e-commerce-full-stack-steel.vercel.app/) · 📂 [GitHub](https://github.com/Alaa-Fawaz-Manea-AFM/e-commerce-Full-Stack)
 
 ---
 
-### 03 — 🎬 STREAMFLIX
+### 🎬 STREAMFLIX — Cinematic Streaming Platform
+> Cinematic movie browsing interface focused on UX and visual performance.
 
-**Cinematic Streaming Platform UI**
+- **Next.js + Framer Motion** interactive UI
+- Skeleton loading & lazy-loaded optimized images
+- Fully responsive discovery & personal lists
 
-A modern movie discovery and streaming-inspired interface focused on visual design and user experience.
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
 
-**Core Features**
-- Cinematic movie browsing interface.
-- Responsive layouts.
-- Interactive animations.
-- Skeleton loading screens.
-- Optimized image loading.
-- Movie discovery and personal lists.
-
-**Tech Stack**
-
-`Next.js` `React.js` `TypeScript` `Framer Motion` `Tailwind CSS`
+📂 [GitHub](https://github.com/Alaa-Fawaz-Manea-AFM)
 
 ---
 
-### 04 — 💬 VIBE
+### 📱 VIBE — Social Networking App
+> Modern social app with activity feed, follows, likes, and nested comments.
 
-**Full-Stack Social Media Platform**
+- Dynamic feed + follow/unfollow relationships
+- **Cloudinary** image uploads
+- **Redux Toolkit** state management
 
-A social networking application focused on content sharing and user interactions.
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
 
-**Core Features**
-- Dynamic social activity feed.
-- Follow and unfollow functionality.
-- Post likes and nested comments.
-- User relationships.
-- Cloudinary media uploads.
-- Redux Toolkit state management.
-
-**Tech Stack**
-
-`Next.js` `React.js` `NestJS` `TypeScript` `Prisma` `PostgreSQL` `Redux Toolkit` `Cloudinary`
+📂 [GitHub](https://github.com/Alaa-Fawaz-Manea-AFM)
 
 ---
 
@@ -224,77 +109,37 @@ A social networking application focused on content sharing and user interactions
 
 <div align="center">
 
-<a href="https://github.com/Alaa-Fawaz-Manea-AFM">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Alaa-Fawaz-Manea-AFM&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=A78BFA&icon_color=7C3AED"/>
-</a>
-<a href="https://github.com/Alaa-Fawaz-Manea-AFM">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alaa-Fawaz-Manea-AFM&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=A78BFA"/>
-</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Alaa-Fawaz-Manea-AFM&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2&icon_color=0A66C2" alt="Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alaa-Fawaz-Manea-AFM&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2" alt="Top Languages" />
 
-<br/><br/>
+<br /><br />
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Alaa-Fawaz-Manea-AFM&theme=tokyonight&hide_border=true&background=09090B&ring=7C3AED&fire=A78BFA"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=Alaa-Fawaz-Manea-AFM&theme=tokyonight&hide_border=true&background=0D1117&ring=8A2BE2&fire=0A66C2&currStreakLabel=8A2BE2" alt="Streak" />
 
-<br/><br/>
+<br /><br />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Alaa-Fawaz-Manea-AFM&theme=tokyo-night&hide_border=true&bg_color=09090B&color=A78BFA&line=7C3AED&point=FFFFFF"/>
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Alaa-Fawaz-Manea-AFM&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=8A2BE2&line=0A66C2&point=FFFFFF" alt="Activity Graph" />
+
+<br /><br />
+
+<img src="https://github-profile-trophy.vercel.app/?username=Alaa-Fawaz-Manea-AFM&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
 
 </div>
 
 ---
-
-## 🎯 Currently Exploring
-
-- 📱 React Native & Expo.
-- 🏗️ Scalable Backend Architecture.
-- ⚡ Performance Optimization.
-- 🔐 Application Security.
-- 🗄️ Advanced Database Design.
-
----
-
-## 🌐 Explore My Portfolio
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,100:7C3AED&height=3&section=header" width="100%"/>
-
-### More Than Just Code — Explore My Work.
-
-Discover my projects, technical skills, and development journey through my personal website.
-
-<a href="https://alaa-fawaz-manea-afm.vercel.app/">
-<img src="https://img.shields.io/badge/EXPLORE_MY_PERSONAL_PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-**[alaa-fawaz-manea-afm.vercel.app](https://alaa-fawaz-manea-afm.vercel.app/)**
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
-<div align="center">
+I'm always interested in connecting with developers, discussing software engineering, and collaborating on meaningful projects.
 
-I'm always open to connecting with developers, sharing ideas, and collaborating on interesting projects.
+<a href="https://alaa-fawaz-manea-afm.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/alaa-fawaz-manea/"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:alaa.fawaz.manea@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<br/>
+<br /><br />
 
-<a href="https://alaa-fawaz-manea-afm.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/alaa-fawaz-manea/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:alaa.fawaz.manea@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Thanks for visiting my GitHub Profile! ⭐**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:09090B&height=120&section=footer" width="100%"/>
+**⭐ Thanks for visiting my profile!**
 
 </div>
