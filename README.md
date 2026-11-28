@@ -109,20 +109,16 @@ My primary focus is the **JavaScript / TypeScript ecosystem** — **Next.js, Rea
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Alaa-Fawaz-Manea-AFM&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2&icon_color=0A66C2" alt="Stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alaa-Fawaz-Manea-AFM&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2" alt="Top Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Alaa-Fawaz-Manea-AFM&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alaa-Fawaz-Manea-AFM&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br /><br />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Alaa-Fawaz-Manea-AFM&theme=tokyonight&hide_border=true&background=0D1117&ring=8A2BE2&fire=0A66C2&currStreakLabel=8A2BE2" alt="Streak" />
+<img width="72%" src="https://streak-stats.demolab.com?user=Alaa-Fawaz-Manea-AFM&theme=tokyonight&hide_border=true" alt="Streak" />
 
 <br /><br />
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Alaa-Fawaz-Manea-AFM&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=8A2BE2&line=0A66C2&point=FFFFFF" alt="Activity Graph" />
-
-<br /><br />
-
-<img src="https://github-profile-trophy.vercel.app/?username=Alaa-Fawaz-Manea-AFM&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
+<img width="88%" src="https://github-readme-activity-graph.vercel.app/graph?username=Alaa-Fawaz-Manea-AFM&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
 
 </div>
 
