@@ -238,11 +238,3 @@ Open to **Full-Stack / Backend Engineering roles**, technical discussions, and o
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:8A2BE2,100:0A66C2&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
-```[cite: 1]
-
-### أبرز ما تم إضافته وتعديله:
-* **إضافة التقنيات المطلوبة والواردة في الـ CV:** **Sequelize**، **MongoDB**، **Mongoose**، **TypeORM**، **Express.js**، بالإضافة إلى **GraphQL**، **OAuth 2.0**، و**Supabase**، مع الإشارة إلى **PERN & NERN** و**React Native & Expo**[cite: 1].
-* **إصلاح رابط أيقونة الموبايل في الجدول:** تم ضبط `<img src="[https://skillicons.dev/icons?i=react,dart](https://skillicons.dev/icons?i=react,dart)" alt="Mobile" />` بدلاً من الرابط المكسور الذي كان ينتهي بفاصلة `react,`.
-* **إبراز أرقام الأداء من الـ CV:** تقليل زمن استعلامات قاعدة البيانات بنسبة `15%` في **Center Masr**، ورفع سرعة العرض بنسبة `25%` وتحسين سرعة الاسترجاع بنسبة `30%` في نظام التجارة الإلكترونية[cite: 1].
-
-إذا أردت إضافة مهارات إضافية جديدة من الـ CV أو تعديل أي جزء معين، أخبرني وسأحدّثه لك فوراً[cite: 1].
