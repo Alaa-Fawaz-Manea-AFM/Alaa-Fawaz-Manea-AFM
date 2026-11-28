@@ -188,7 +188,7 @@ A comprehensive educational platform designed to connect students, teachers, and
 
 **Links:** [Live Frontend](https://center-masr-full-stack-graduation-n.vercel.app/) · [Backend](https://center-masr-full-stack-graduation.vercel.app/) · [GitHub Repository](https://github.com/Alaa-Fawaz-Manea-AFM/center_masr_Full_Stack_Graduation)
 
-### 🛒 2. NEXUS | Full-Stack E-Commerce Platform
+### 🛒 2. Full-Stack E-Commerce Platform
 
 A modern E-Commerce platform featuring a responsive storefront, product management, secure authentication, order processing, and Admin and Vendor dashboards.
 
