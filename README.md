@@ -1,8 +1,7 @@
-:::writing{variant="document" id="93714"}
- <div align="center">
+<div align="center">
 
   <a href="https://github.com/Alaa-Fawaz-Manea-AFM">
-    <img src="https://github.com/Alaa-Fawaz-Manea-AFM.png" width="150" height="150" style="border-radius: 50%;" alt="Alaa Fawaz" />
+    <img src="https://github.com/Alaa-Fawaz-Manea-AFM.png" width="150" height="150" alt="Alaa Fawaz" />
   </a>
 
   # Hi, I'm Alaa Fawaz 👋
@@ -103,7 +102,7 @@ My primary focus is the **JavaScript / TypeScript ecosystem**, including Next.js
 ### 📱 Mobile Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,dart" alt="Mobile Development Technologies" />
+  <img src="https://skillicons.dev/icons?i=react,expo,dart" alt="Mobile Development Technologies" />
 </p>
 
 - React Native
@@ -156,6 +155,7 @@ My primary focus is the **JavaScript / TypeScript ecosystem**, including Next.js
 A comprehensive educational platform designed to connect students, teachers, and educational centers through a unified digital ecosystem.
 
 **Key Highlights:**
+
 - Developed a modular backend architecture using NestJS and TypeScript.
 - Implemented JWT authentication and Role-Based Access Control (RBAC).
 - Built educational management functionality for multiple user roles.
@@ -174,6 +174,7 @@ A comprehensive educational platform designed to connect students, teachers, and
 A modern E-Commerce platform featuring a responsive storefront, product management, secure authentication, order processing, and Admin and Vendor dashboards.
 
 **Key Highlights:**
+
 - Built a responsive storefront using Next.js and TypeScript.
 - Developed backend services and RESTful APIs using NestJS.
 - Implemented JWT authentication and role-based authorization.
@@ -192,6 +193,7 @@ A modern E-Commerce platform featuring a responsive storefront, product manageme
 A cinematic streaming-platform interface inspired by modern movie streaming services, focusing on user experience, responsive layouts, and visual performance.
 
 **Key Highlights:**
+
 - Designed a modern movie browsing experience.
 - Built interactive interfaces using Next.js and Framer Motion.
 - Implemented responsive content layouts and skeleton loading screens.
@@ -207,6 +209,7 @@ A cinematic streaming-platform interface inspired by modern movie streaming serv
 A modern social networking application designed to support user interactions, content sharing, and social relationships.
 
 **Key Highlights:**
+
 - Developed a dynamic social media activity feed.
 - Implemented follow and unfollow functionality.
 - Built post likes and nested comments.
@@ -250,20 +253,19 @@ A modern social networking application designed to support user interactions, co
 
 <div align="center">
 
-  I'm always interested in connecting with developers, discussing software engineering, exploring new technologies, and collaborating on meaningful projects.
+I'm always interested in connecting with developers, discussing software engineering, exploring new technologies, and collaborating on meaningful projects.
 
-  <br />
+<br />
 
-  <a href="https://linkedin.com/in/alaa-fawaz-manea">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:alaa.fawaz.manea@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+<a href="https://linkedin.com/in/alaa-fawaz-manea">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:alaa.fawaz.manea@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-  <br /><br />
+<br /><br />
 
-  **Thanks for visiting my profile! ⭐**
+**Thanks for visiting my profile! ⭐**
 
 </div>
-:::
