@@ -120,7 +120,7 @@ My primary focus is the **JavaScript / TypeScript ecosystem**, including Next.js
 ### 📱 Mobile Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,dart" alt="Mobile Development Technologies" />
+  <img src="https://skillicons.dev/icons?i=react" alt="Mobile Development Technologies" />
 </p>
 
 - React Native
