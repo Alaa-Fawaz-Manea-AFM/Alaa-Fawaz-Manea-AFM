@@ -5,7 +5,7 @@
 
 <!-- Avatar -->
 <a href="https://github.com/Alaa-Fawaz-Manea-AFM">
-  <img src="https://github.com/Alaa-Fawaz-Manea-AFM.png" width="150" height="150" alt="Alaa Fawaz" />
+  <img src="https://github.com/Alaa-Fawaz-Manea-AFM.png" width="150" height="150" alt="Alaa Fawaz Manea" />
 </a>
 
 <br />
@@ -47,22 +47,22 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚙️ Backend, APIs & Data Layer</h3>
+      <h3>⚙️ Backend, APIs &amp; Data Layer</h3>
       <ul>
-        <li><b>Node.js, Express.js & NestJS</b> for modular backends, RESTful APIs, & <b>GraphQL</b></li>
-        <li>Authentication & security with <b>JWT</b> & <b>OAuth 2.0</b></li>
-        <li>Real-time communication via <b>WebSockets (WS) & Socket.IO</b></li>
-        <li><b>PostgreSQL, MySQL, MongoDB, Redis & Supabase</b></li>
-        <li>ORMs & ODMs: <b>Prisma ORM, Sequelize, TypeORM & Mongoose</b> with query optimization & indexing</li>
+        <li><b>Node.js, Express.js &amp; NestJS</b> for modular backends, RESTful APIs, &amp; <b>GraphQL</b></li>
+        <li>Authentication &amp; security with <b>JWT</b> &amp; <b>OAuth 2.0</b></li>
+        <li>Real-time communication via <b>WebSockets (WS) &amp; Socket.IO</b></li>
+        <li><b>PostgreSQL, MySQL, MongoDB, Redis &amp; Supabase</b></li>
+        <li>ORMs &amp; ODMs: <b>Prisma ORM, Sequelize, TypeORM &amp; Mongoose</b> with query optimization &amp; indexing</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🎨 Frontend, UI & Mobile Experience</h3>
+      <h3>🎨 Frontend, UI &amp; Mobile Experience</h3>
       <ul>
-        <li><b>HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js & Next.js</b></li>
-        <li>State management & styling with <b>Redux Toolkit, Tailwind CSS, Shadcn/ui & Framer Motion</b></li>
-        <li>Responsive web design & clean UI engineering</li>
-        <li>Cross-platform mobile development with <b>React Native & Expo</b></li>
+        <li><b>HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js &amp; Next.js</b></li>
+        <li>State management &amp; styling with <b>Redux Toolkit, Tailwind CSS, Shadcn/ui &amp; Framer Motion</b></li>
+        <li>Responsive web design &amp; clean UI engineering</li>
+        <li>Cross-platform mobile development with <b>React Native &amp; Expo</b></li>
       </ul>
     </td>
   </tr>
@@ -72,32 +72,32 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
 
 ---
 
-## 🛠️ Tech Stack & Arsenal
+## 🛠️ Tech Stack &amp; Arsenal
 
 <div align="center">
 
 | Domain | Core Technologies |
 | :--- | :--- |
 | **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,dart,html,css" alt="Languages" /> |
-| **Frontend & UI** | <img src="https://skillicons.dev/icons?i=nextjs,react,redux,tailwind,sass,bootstrap" alt="Frontend" /> |
-| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql" alt="Backend" /> |
+| **Frontend &amp; UI** | <img src="https://skillicons.dev/icons?i=nextjs,react,redux,tailwind,sass,bootstrap" alt="Frontend" /> |
+| **Backend &amp; APIs** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql" alt="Backend" /> |
 | **Mobile Dev** | <img src="https://skillicons.dev/icons?i=react" alt="Mobile" /> |
-| **Databases, ORMs & ODM** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,sequelize" alt="Databases" /> |
-| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman" alt="DevOps" /> |
+| **Databases, ORMs &amp; ODM** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,sequelize" alt="Databases" /> |
+| **DevOps &amp; Tools** | <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman" alt="DevOps" /> |
 
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=flat-square&logo=auth0&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" alt="Mongoose" />
+  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" alt="Sequelize" />
+  <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white" alt="TypeORM" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=flat-square&logo=auth0&logoColor=white" alt="OAuth 2.0" />
 </p>
 
 ---
@@ -110,15 +110,16 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
       <h3>🎓 Center Masr — Graduation Project (EdTech)</h3>
       <p>Full-stack educational platform connecting students, teachers, and educational centers across multi-role workflows.</p>
       <ul>
-        <li>Multi-role workflows for <b>3+ user types</b> (centers, teachers, students)</li>
-        <li>Real-time bi-directional chat via <b>WebSockets (WS)</b></li>
-        <li>Relational schema with <b>Prisma & PostgreSQL</b>, cutting query latency by <b>15%</b> via indexing</li>
+        <li>Multi-role workflows for <b>3+ user types</b> (centers, teachers, students) with RBAC authorization</li>
+        <li>Real-time bi-directional messaging via <b>WebSockets (WS)</b> with live presence &amp; typing indicators</li>
+        <li>Relational schema with <b>Prisma &amp; PostgreSQL</b>, optimizing complex queries through strategic indexing</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
-        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" alt="Next.js" />
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
+        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white" alt="WebSockets" />
       </p>
       <p>
         🔗 <a href="https://center-masr-full-stack-graduation-n.vercel.app/"><b>Live</b></a> ·
@@ -127,18 +128,18 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛒 E-Commerce Enterprise System</h3>
-      <p>Full-stack e-commerce application with shopping flows, dynamic catalogs, custom filtering, and Admin/Vendor dashboards.</p>
+      <h3>🛒 Nexus — Enterprise E-Commerce Platform</h3>
+      <p>Full-stack e-commerce system featuring dynamic catalogs, multi-criteria filtering, cart flows, and Admin/Vendor dashboards.</p>
       <ul>
-        <li>Boosted rendering speed by <b>25%</b> via <b>Next.js</b></li>
-        <li>Improved database retrieval speed by <b>30%</b> under heavy simulated load via query & hydration optimization</li>
-        <li><b>NestJS</b> backend with <b>Redis</b> caching & <b>PostgreSQL / Prisma</b></li>
+        <li>Server-rendered storefront with <b>Next.js</b> &amp; centralized client state via <b>Redux Toolkit</b></li>
+        <li>High-throughput <b>NestJS</b> REST API backed by <b>Redis</b> caching and <b>PostgreSQL / Prisma</b></li>
+        <li>End-to-end order lifecycle, inventory tracking, and role-protected management panels</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
-        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-        <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" alt="Next.js" />
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+        <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
       </p>
       <p>
         🔗 <a href="https://e-commerce-full-stack-uebm.vercel.app/"><b>Live</b></a> ·
@@ -149,35 +150,36 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎬 STREAMFLIX — Streaming Platform UI</h3>
-      <p>Cinematic media discovery interface engineered for smooth transitions, responsiveness, and visual speed.</p>
+      <h3>🍔 Foodie — Bilingual Food Ordering Platform</h3>
+      <p>Full-stack food ordering web application with Arabic/English localization, dynamic menu filtering, and checkout workflows.</p>
       <ul>
-        <li>Interactive browsing & motion with <b>Next.js & Framer Motion</b></li>
-        <li>Custom skeleton loaders & lazy-loaded image pipelines</li>
-        <li>Personalized watchlists & responsive grid layouts</li>
+        <li>Full <b>Arabic &amp; English</b> internationalization with automatic <b>RTL / LTR</b> layout switching via <b>next-intl</b></li>
+        <li>Cart management, server-side discount &amp; order calculations, and COD/Online checkout flows</li>
+        <li>Comprehensive <b>Admin Dashboard</b> for product and category CRUD operations with <b>Cloudinary</b> media</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
-        <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/next--intl-06B6D4?style=flat-square&logo=googletranslate&logoColor=white" alt="next-intl" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
       </p>
       <p>
         📂 <a href="https://github.com/Alaa-Fawaz-Manea-AFM"><b>GitHub Repository</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📱 VIBE — Social Media Platform</h3>
-      <p>Full-stack social platform supporting real-time connections, dynamic feeds, social graphs, and media sharing.</p>
+      <h3>📱 VIBE — Full-Stack Social Media Platform</h3>
+      <p>Interactive social networking application supporting real-time connections, dynamic feeds, social graphs, and media sharing.</p>
       <ul>
-        <li>Secure <b>JWT</b> authentication, dynamic feeds, follows, likes, & nested comments</li>
-        <li>Automated media uploads via <b>Cloudinary</b></li>
-        <li><b>Next.js + NestJS + PostgreSQL / Prisma</b> with <b>Redux Toolkit</b></li>
+        <li>Secure <b>JWT</b> authentication, personalized feeds, follow graphs, likes, and nested comments</li>
+        <li>Automated image optimization &amp; cloud storage pipeline via <b>Cloudinary</b></li>
+        <li>Built with <b>Next.js, NestJS, PostgreSQL, Prisma</b>, and smooth motion transitions</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
-        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" alt="Next.js" />
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
       </p>
       <p>
         📂 <a href="https://github.com/Alaa-Fawaz-Manea-AFM"><b>GitHub Repository</b></a>
@@ -188,7 +190,7 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
 
 ---
 
-## 📈 Engineering Velocity & GitHub Metrics
+## 📈 Engineering Velocity &amp; GitHub Metrics
 
 <div align="center">
 
