@@ -142,7 +142,7 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
         <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
       </p>
       <p>
-        🔗 <a href="https://e-commerce-full-stack-uebm.vercel.app/"><b>Live</b></a> ·
+        🔗 <a href="https://e-commerce-full-stack-o9lx.vercel.app/"><b>Live</b></a> ·
         ⚙️ <a href="https://e-commerce-full-stack-steel.vercel.app/"><b>Backend</b></a> ·
         📂 <a href="https://github.com/Alaa-Fawaz-Manea-AFM/e-commerce-Full-Stack"><b>GitHub</b></a>
       </p>
