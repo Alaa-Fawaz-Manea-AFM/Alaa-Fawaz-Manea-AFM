@@ -128,23 +128,23 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛒 Enterprise E-Commerce Platform</h3>
-      <p>Full-stack e-commerce system featuring dynamic catalogs, multi-criteria filtering, cart flows, and Admin/Vendor dashboards.</p>
+      <h3>📱 Full-Stack Social Media Platform</h3>
+      <p>Interactive social networking application supporting real-time connections, dynamic feeds, social graphs, and media sharing.</p>
       <ul>
-        <li>Server-rendered storefront with <b>Next.js</b> &amp; centralized client state via <b>Redux Toolkit</b></li>
-        <li>High-throughput <b>NestJS</b> REST API backed by <b>Redis</b> caching and <b>PostgreSQL / Prisma</b></li>
-        <li>End-to-end order lifecycle, inventory tracking, and role-protected management panels</li>
+        <li>Secure <b>JWT</b> authentication, personalized feeds, follow graphs, likes, and nested comments</li>
+        <li>Automated image optimization &amp; cloud storage pipeline via <b>Cloudinary</b></li>
+        <li>Built with <b>Next.js, NestJS, PostgreSQL, Prisma</b>, and smooth motion transitions</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" alt="Next.js" />
         <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-        <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
       </p>
       <p>
-        🔗 <a href="https://e-commerce-full-stack-o9lx.vercel.app/"><b>Live</b></a> ·
-        ⚙️ <a href="https://e-commerce-full-stack-steel.vercel.app/"><b>Backend</b></a> ·
-        📂 <a href="https://github.com/Alaa-Fawaz-Manea-AFM/e-commerce-Full-Stack"><b>GitHub</b></a>
+        🔗 <a href="https://social-media-full-stack-fzzf.vercel.app/"><b>Live</b></a> ·
+        ⚙️ <a href="https://social-media-full-stack-green.vercel.app/"><b>Backend</b></a> ·
+        📂 <a href="https://github.com/Alaa-Fawaz-Manea-AFM/social-media-Full-Stack"><b>GitHub</b></a>
       </p>
     </td>
   </tr>
@@ -164,25 +164,29 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
         <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
       </p>
       <p>
-        📂 <a href="https://github.com/Alaa-Fawaz-Manea-AFM"><b>GitHub Repository</b></a>
+        🔗 <a href="https://food-full-stack-wczv.vercel.app/en"><b>Live</b></a> ·
+        ⚙️ <a href="https://food-full-stack-nine.vercel.app/"><b>Backend</b></a> ·
+        📂 <a href="https://github.com/Alaa-Fawaz-Manea-AFM/Food-Full-Stack"><b>GitHub</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📱 Full-Stack Social Media Platform</h3>
-      <p>Interactive social networking application supporting real-time connections, dynamic feeds, social graphs, and media sharing.</p>
+      <h3>🛒 Enterprise E-Commerce Platform</h3>
+      <p>Full-stack e-commerce system featuring dynamic catalogs, multi-criteria filtering, cart flows, and Admin/Vendor dashboards.</p>
       <ul>
-        <li>Secure <b>JWT</b> authentication, personalized feeds, follow graphs, likes, and nested comments</li>
-        <li>Automated image optimization &amp; cloud storage pipeline via <b>Cloudinary</b></li>
-        <li>Built with <b>Next.js, NestJS, PostgreSQL, Prisma</b>, and smooth motion transitions</li>
+        <li>Server-rendered storefront with <b>Next.js</b> &amp; centralized client state via <b>Redux Toolkit</b></li>
+        <li>High-throughput <b>NestJS</b> REST API backed by <b>Redis</b> caching and <b>PostgreSQL / Prisma</b></li>
+        <li>End-to-end order lifecycle, inventory tracking, and role-protected management panels</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" alt="Next.js" />
         <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+        <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
       </p>
       <p>
-        📂 <a href="https://github.com/Alaa-Fawaz-Manea-AFM"><b>GitHub Repository</b></a>
+        🔗 <a href="https://e-commerce-full-stack-o9lx.vercel.app/"><b>Live</b></a> ·
+        ⚙️ <a href="https://e-commerce-full-stack-steel.vercel.app/"><b>Backend</b></a> ·
+        📂 <a href="https://github.com/Alaa-Fawaz-Manea-AFM/e-commerce-Full-Stack"><b>GitHub</b></a>
       </p>
     </td>
   </tr>
