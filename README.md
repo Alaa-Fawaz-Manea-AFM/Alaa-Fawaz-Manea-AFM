@@ -128,7 +128,7 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛒 Nexus — Enterprise E-Commerce Platform</h3>
+      <h3>🛒 Enterprise E-Commerce Platform</h3>
       <p>Full-stack e-commerce system featuring dynamic catalogs, multi-criteria filtering, cart flows, and Admin/Vendor dashboards.</p>
       <ul>
         <li>Server-rendered storefront with <b>Next.js</b> &amp; centralized client state via <b>Redux Toolkit</b></li>
