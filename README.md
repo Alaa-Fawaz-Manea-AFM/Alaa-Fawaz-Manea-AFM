@@ -198,7 +198,7 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
 
 <div align="center">
 
-<!-- Contribution Snake Animation (requires snake.yml workflow run) -->
+<!-- Contribution Snake Animation (تأكد من تشغيل snake.yml في تبويب Actions أولاً) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alaa-Fawaz-Manea-AFM/Alaa-Fawaz-Manea-AFM/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alaa-Fawaz-Manea-AFM/Alaa-Fawaz-Manea-AFM/output/github-snake.svg" />
@@ -207,8 +207,8 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
 
 <br /><br />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Alaa-Fawaz-Manea-AFM&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alaa-Fawaz-Manea-AFM&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=Alaa-Fawaz-Manea-AFM&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Alaa-Fawaz-Manea-AFM&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br /><br />
 
