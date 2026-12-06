@@ -11,7 +11,7 @@
 <br />
 
 <!-- Dynamic Typing Tagline -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%7C+PERN+%26+NERN+Ecosystem;Next.js+%2B+React+%2B+TypeScript+%2B+Express+%2B+NestJS;PostgreSQL+%2B+MongoDB+%2B+Prisma+%2B+Sequelize+%2B+TypeORM+%2B+Mongoose;Real-Time+WebSockets+%2C+GraphQL+%26+Scalable+APIs" alt="Typing Tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=980&lines=Full-Stack+Developer+%7C+PERN+%26+NERN+Ecosystem;Next.js+%2B+React+%2B+TypeScript+%2B+Express+%2B+NestJS;PostgreSQL+%2B+MongoDB+%2B+Redis+%2B+Supabase;Prisma+%2B+Sequelize+%2B+TypeORM+%2B+Mongoose;Real-Time+WebSockets+%2C+GraphQL+%26+Scalable+APIs" alt="Typing Tagline" />
 
 <br /><br />
 
