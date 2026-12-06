@@ -202,7 +202,8 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alaa-Fawaz-Manea-AFM/Alaa-Fawaz-Manea-AFM/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alaa-Fawaz-Manea-AFM/Alaa-Fawaz-Manea-AFM/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Alaa-Fawaz-Manea-AFM/Alaa-Fawaz-Manea-AFM/output/github-snake-dark.svg" width="100%" />
+  <!-- Activity Graph (يشتغل مباشرة بدون GitHub Actions) -->
+<img alt="GitHub Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Alaa-Fawaz-Manea-AFM&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </picture>
 
 <br /><br />
